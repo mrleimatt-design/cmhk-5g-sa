@@ -4,9 +4,10 @@ A reusable skill for diagnosing CMHK eSIM roaming and 5G SA on iPhone. It guides
 
 ## Install in Codex
 
-Clone this repository into your Codex skills directory:
+Run these commands in Terminal:
 
 ```sh
+mkdir -p ~/.codex/skills
 git clone https://github.com/mrleimatt-design/cmhk-5g-sa.git ~/.codex/skills/cmhk-5g-sa
 ```
 
