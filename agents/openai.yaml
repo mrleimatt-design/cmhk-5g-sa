@@ -1,0 +1,4 @@
+interface:
+  display_name: "CMHK 5G SA"
+  short_description: "排查 iPhone 上 CMHK eSIM 的内地漫游与 5G SA"
+  default_prompt: "请按 CMHK 5G SA skill 帮我排查当前 iPhone 的 CMHK eSIM 漫游；先只读核查，再汇报可选操作。"
